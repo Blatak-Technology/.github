@@ -1,4 +1,3 @@
-# Blatak Technology
 
 Welcome to **Blatak Technology** – Innovating the Future, One Solution at a Time.
 
